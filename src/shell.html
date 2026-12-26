@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<title>Skuldavík</title>
+<meta name="claude:search" content="Skuldavík er íslenskt leikjaapp fyrir síma með sex smáleikjum: Útrásin (idle-tycoon), Zombívaktin (lifðu af uppvakninga), Réttir (flokkaðu kindur á tíma), Bolludagur (kúluskot), Mávavaktin (turnavörn) og Álfhóllinn (brautavörn). Teiknaður smábær er valmyndin. An Icelandic mini game collection: idle tycoon, zombie survival, sheep sorting, bubble shooter, tower defence and lane defence.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6cc1e6">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<div id="hub" class="screen" data-g="hub"></div>
+<div id="app" class="screen" data-g="utrasin" hidden>
+  <header id="sky"><div class="hud">
+    <div class="top"><button class="ico" id="home" data-a="home"><span></span></button><div class="pill" id="trustP"><span><span id="trustL"></span> <span id="trust"></span></span></div><span class="sp"></span>
+      <button class="ico" id="bag" data-a="shop"><span></span></button><button class="ico" id="gear" data-a="set"><span></span></button></div>
+    <h1 id="money" class="big"></h1><div id="rate"></div><div id="boosts"></div></div><div id="toasts" aria-live="polite"></div></header>
+  <div id="news"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h16v16H5a3 3 0 0 1-3-3zM18 8h4v9a3 3 0 0 1-4 2.800z" fill="#14263a"/><path d="M5 7.500h10v4H5zM5 14h10M5 17h7" stroke="#fff" stroke-width="1.600" fill="none"/></svg><div id="newsP"></div></div>
+  <section id="risk">
+    <div class="meter" id="meter" role="meter" aria-valuemin="0" aria-valuemax="100"><i id="bubBar"></i><u></u><b><span id="bubT"></span><span id="bubN"></span></b></div>
+    <div class="two"><button class="btn pink" id="loan" data-a="loan"><span id="loanT"></span><small id="loanS"></small></button><button class="btn red" id="crashB" data-a="crash"><span id="crashT"></span><small id="crashS"></small></button></div>
+  </section>
+  <main id="list"></main>
+  <div id="modes" role="group"></div>
+  <nav id="tabs" role="tablist"></nav>
+  <div id="crash" role="alertdialog" aria-modal="true"></div>
+</div>
+<div id="rettir" class="screen" data-g="rettir" hidden></div>
+<div id="zombi" class="screen cg" data-g="zombi" hidden></div>
+<div id="bollur" class="screen cg" data-g="bollur" hidden></div>
+<div id="mavar" class="screen cg" data-g="mavar" hidden></div>
+<div id="alfar" class="screen cg" data-g="alfar" hidden></div>
+<dialog id="sheet"></dialog>
+<script>
+'use strict';
+/*JS*/
+</script>
+</body>
+</html>
